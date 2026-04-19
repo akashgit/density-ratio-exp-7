@@ -1,0 +1,186 @@
+{
+  "exp6_s1_contrastive": {
+    "per_domain": {
+      "math": {
+        "pearson_r": 0.8172,
+        "spearman_r": 0.7167,
+        "slope": 0.017213,
+        "intercept": -7.09,
+        "pair_acc": 1.0,
+        "h_std": 13.11,
+        "h_mean": -4.81,
+        "baseline_r": 0.9297,
+        "delta_r": -0.1126,
+        "h_vs_true_qwen_r": 0.3748
+      },
+      "coding": {
+        "pearson_r": 0.9198,
+        "spearman_r": 0.7365,
+        "slope": 0.013563,
+        "intercept": -11.36,
+        "pair_acc": 1.0,
+        "h_std": 12.76,
+        "h_mean": -8.11,
+        "baseline_r": 0.9519,
+        "delta_r": -0.0321,
+        "h_vs_true_qwen_r": 0.7867
+      },
+      "general": {
+        "pearson_r": 0.8417,
+        "spearman_r": 0.7494,
+        "slope": 0.013269,
+        "intercept": -13.08,
+        "pair_acc": 1.0,
+        "h_std": 12.21,
+        "h_mean": -10.05,
+        "baseline_r": 0.9086,
+        "delta_r": -0.067,
+        "h_vs_true_qwen_r": 0.2
+      }
+    },
+    "combined": {
+      "pearson_r": 0.8095,
+      "slope": 0.014429,
+      "h_std": 12.96,
+      "n": 340
+    }
+  },
+  "exp7_s1_temp_scaled": {
+    "per_domain": {
+      "math": {
+        "pearson_r": 0.9405,
+        "spearman_r": 0.8516,
+        "slope": 0.743317,
+        "intercept": -86.22,
+        "pair_acc": 0.975,
+        "h_std": 491.83,
+        "h_mean": 12.31,
+        "baseline_r": 0.9297,
+        "delta_r": 0.0108,
+        "h_vs_true_qwen_r": 0.5773
+      },
+      "coding": {
+        "pearson_r": 0.9675,
+        "spearman_r": 0.8661,
+        "slope": 0.54993,
+        "intercept": -131.79,
+        "pair_acc": 1.0,
+        "h_std": 492.0,
+        "h_mean": 0.0,
+        "baseline_r": 0.9519,
+        "delta_r": 0.0157,
+        "h_vs_true_qwen_r": 0.8931
+      },
+      "general": {
+        "pearson_r": 0.9348,
+        "spearman_r": 0.865,
+        "slope": 0.593799,
+        "intercept": -127.47,
+        "pair_acc": 0.9833,
+        "h_std": 491.93,
+        "h_mean": 8.2,
+        "baseline_r": 0.9086,
+        "delta_r": 0.0262,
+        "h_vs_true_qwen_r": 0.47
+      }
+    },
+    "combined": {
+      "pearson_r": 0.933,
+      "slope": 0.631236,
+      "h_std": 491.92,
+      "n": 340
+    }
+  },
+  "exp6b_s2_varreg": {
+    "per_domain": {
+      "math": {
+        "pearson_r": 0.9336,
+        "spearman_r": 0.7515,
+        "slope": 0.782787,
+        "intercept": 479.26,
+        "pair_acc": 1.0,
+        "h_std": 14.79,
+        "h_mean": -122.05,
+        "baseline_r": 0.9297,
+        "delta_r": 0.0039,
+        "h_vs_true_qwen_r": 0.6132
+      },
+      "coding": {
+        "pearson_r": 0.9577,
+        "spearman_r": 0.7595,
+        "slope": 0.66665,
+        "intercept": 529.08,
+        "pair_acc": 1.0,
+        "h_std": 24.99,
+        "h_mean": -113.6,
+        "baseline_r": 0.9519,
+        "delta_r": 0.0059,
+        "h_vs_true_qwen_r": 0.8878
+      },
+      "general": {
+        "pearson_r": 0.9122,
+        "spearman_r": 0.7533,
+        "slope": 0.838998,
+        "intercept": 586.22,
+        "pair_acc": 1.0,
+        "h_std": 20.05,
+        "h_mean": -119.4,
+        "baseline_r": 0.9086,
+        "delta_r": 0.0035,
+        "h_vs_true_qwen_r": 0.3306
+      }
+    },
+    "combined": {
+      "pearson_r": 0.9213,
+      "slope": 0.780099,
+      "h_std": 19.08,
+      "n": 340
+    }
+  },
+  "exp7_s2_nce_varreg": {
+    "per_domain": {
+      "math": {
+        "pearson_r": 0.9649,
+        "spearman_r": 0.7584,
+        "slope": 1.503928,
+        "intercept": 518.03,
+        "pair_acc": 1.0,
+        "h_std": 491.83,
+        "h_mean": 12.31,
+        "baseline_r": 0.9297,
+        "delta_r": 0.0352,
+        "h_vs_true_qwen_r": 0.5773
+      },
+      "coding": {
+        "pearson_r": 0.987,
+        "spearman_r": 0.759,
+        "slope": 1.190708,
+        "intercept": 517.1,
+        "pair_acc": 1.0,
+        "h_std": 492.0,
+        "h_mean": 0.0,
+        "baseline_r": 0.9519,
+        "delta_r": 0.0351,
+        "h_vs_true_qwen_r": 0.8931
+      },
+      "general": {
+        "pearson_r": 0.9621,
+        "spearman_r": 0.7649,
+        "slope": 1.410645,
+        "intercept": 583.21,
+        "pair_acc": 1.0,
+        "h_std": 491.93,
+        "h_mean": 8.2,
+        "baseline_r": 0.9086,
+        "delta_r": 0.0534,
+        "h_vs_true_qwen_r": 0.47
+      }
+    },
+    "combined": {
+      "pearson_r": 0.9634,
+      "slope": 1.388118,
+      "h_std": 491.92,
+      "n": 340
+    }
+  }
+}

@@ -1,0 +1,30 @@
+============================================================
+DENSITY RATIO EXP 7 — TEMPERATURE-SCALED CONTRASTIVE + NCE
+Temperature τ = 200, Stage 2: NCE + var_reg
+============================================================
+
+--- FULL COMPARISON ---
+  Method                                     r      slope    h_std    delta_r
+  Exp4 CE                                0.780      0.014      N/A        N/A
+  Exp5 NCE (collapsed)                   0.917     0.757*      0.0     +0.000
+  exp6_s1_contrastive                    0.809     0.0144     13.0    -0.0706
+  exp7_s1_temp_scaled                    0.933     0.6312    491.9    +0.0176
+  exp6b_s2_varreg                        0.921     0.7801     19.1    +0.0044
+  exp7_s2_nce_varreg                     0.963     1.3881    491.9    +0.0412
+
+  * Exp5 slope from noise logprob, h(x)=constant
+
+--- PER-DOMAIN: exp7_s1_temp_scaled ---
+  math: r=0.9405 slope=0.743317 h_std=491.8 delta_r=+0.0108 h_vs_qwen=0.5773 pair_acc=0.9750
+  coding: r=0.9675 slope=0.549930 h_std=492.0 delta_r=+0.0157 h_vs_qwen=0.8931 pair_acc=1.0000
+  general: r=0.9348 slope=0.593799 h_std=491.9 delta_r=+0.0262 h_vs_qwen=0.4700 pair_acc=0.9833
+
+--- PER-DOMAIN: exp7_s2_nce_varreg ---
+  math: r=0.9649 slope=1.503928 h_std=491.8 delta_r=+0.0352 h_vs_qwen=0.5773 pair_acc=1.0000
+  coding: r=0.9870 slope=1.190708 h_std=492.0 delta_r=+0.0351 h_vs_qwen=0.8931 pair_acc=1.0000
+  general: r=0.9621 slope=1.410645 h_std=491.9 delta_r=+0.0534 h_vs_qwen=0.4700 pair_acc=1.0000
+
+--- KEY QUESTION: Did temperature scaling improve h(x) scale? ---
+  Stage 1 h_std: 13.0 (no temp) -> 491.9 (τ=200)
+  Stage 1 slope: 0.014429 (no temp) -> 0.631236 (τ=200)
+  YES: h(x) spread increased 38.0x
